@@ -7,6 +7,7 @@ Here you can learn how to setup your bot!
 * ROBLOX Studio
 * A [trello](https://trello.com) account
 * A Discord bot application.
+* An [uptime robot](https://uptimerobot.com) account.
 
 ## Setting up Discord-side:
 Make a discord bot application. To do this, [click me](https://discordapp.com/developers) and click new application. It looks like this:     ![](https://cdn.glitch.com/9f2f779a-110b-4152-bae1-3939cac6337d%2F23315f2a-a49d-44bf-90db-5917a1a848a9.image.png?v=1585563587347)
