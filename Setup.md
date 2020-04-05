@@ -38,7 +38,7 @@ Click "Copy" under "Token". ![](https://cdn.glitch.com/9f2f779a-110b-4152-bae1-3
 
 **WARNING: DO NOT SHARE THIS TO ANYONE. ANYONE CAN MESS AROUND WITH YOUR BOT WITH THIS.**
 
-Go back to `config.json' and paste the token where it says `"insert-bot-token`.
+Go back to `config.json` and paste the token where it says `"insert-bot-token"`.
 ![](https://cdn.glitch.com/9f2f779a-110b-4152-bae1-3939cac6337d%2F263c18f8-f767-464f-8a77-31d996dca68c.image.png?v=1585564812438)
 
 Your bot should be online. So that's the Discord-side done, now the Trello-side!
