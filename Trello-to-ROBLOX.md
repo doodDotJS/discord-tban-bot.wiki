@@ -11,4 +11,4 @@
 --- Instructions will be on the `README` script inside the folder.
 
 
-** So that's it! Setup is now complete.**
+**So that's it! Setup is now complete.**
