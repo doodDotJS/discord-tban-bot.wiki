@@ -3,7 +3,7 @@
 Here you can learn how to setup your bot!
 
 # What you need:
-* A [glitch](https://glitch.com) account.
+* A [glitch](https://glitch.com) account.(or your preferred hosting site)
 * ROBLOX Studio
 * A [trello](https://trello.com) account
 * A Discord bot application.
