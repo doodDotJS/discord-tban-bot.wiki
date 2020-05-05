@@ -12,3 +12,6 @@
 
 
 **So that's it! Setup is now complete.**
+
+# Before I forget:
+Create a role called `TBan Permisssion`. This will give you access to use the tban command.
