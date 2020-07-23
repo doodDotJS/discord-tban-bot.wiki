@@ -1,1 +1,0 @@
-DM me at `DudeIsFat#2122` or head to my [support server](https://discord.gg/4EJSUqN)
